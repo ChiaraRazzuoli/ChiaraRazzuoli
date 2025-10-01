@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**ChiaraRazzuoli/ChiaraRazzuoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hi there 👋, I'm Chiara
+🎓 Biomedical Engineer | MSc in Biomedical Engineering – Neuroengineering @ Politecnico di Torino & Chalmers University of Technology  
+🔬 Interests  
+- Biomedical engineering & medical technologies  
+- Neuroscience, BCI & neuroprosthetics  
+- Somatosensory perception & intracortical microstimulation  
+- Neurotechnology for rehabilitation and patient care
+🌱 What drives me
+Curiosity, adaptability, and a constant desire to learn.
+Collaborating in international and interdisciplinary teams.
+Developing biomedical technologies with tangible impact on healthcare.
+📫 Get in touch
+📧 [chiara.razzuoli@gmail.com]
